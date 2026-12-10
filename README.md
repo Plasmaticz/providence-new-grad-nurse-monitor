@@ -5,11 +5,11 @@
 ## Current Portland openings
 
 <!-- PROVIDENCE-JOBS:START -->
-**1 current opening**
+**0 current openings**
 
 | Position | Location | Posted | Requisition |
 | --- | --- | --- | --- |
-| [RN Resident - Medical Oncology](https://providence.jobs/portland-or/rn-resident-medical-oncology/8ED2E0E3CA57401CB9716C1A44B7E416/job/) | Portland, OR | 2026-11-30 | 475491 |
+| No matching openings are currently listed. |  |  |  |
 
 [View the full Providence campaign](https://providence.jobs/campaigns/rn-resident-graduate/jobs/)
 <!-- PROVIDENCE-JOBS:END -->
