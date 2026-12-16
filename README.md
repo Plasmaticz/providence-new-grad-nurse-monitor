@@ -5,11 +5,11 @@
 ## Current Portland openings
 
 <!-- PROVIDENCE-JOBS:START -->
-**0 current openings**
+**1 current opening**
 
 | Position | Location | Posted | Requisition |
 | --- | --- | --- | --- |
-| No matching openings are currently listed. |  |  |  |
+| [RN Resident- NICU](https://providence.jobs/portland-or/rn-resident-nicu/3331E315F7C943999CFAF94EE85AF3FF/job/) | Portland, OR | 2026-12-16 | 477781 |
 
 [View the full Providence campaign](https://providence.jobs/campaigns/rn-resident-graduate/jobs/)
 <!-- PROVIDENCE-JOBS:END -->
