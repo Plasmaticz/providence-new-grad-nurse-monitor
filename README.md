@@ -5,11 +5,11 @@
 ## Current Portland openings
 
 <!-- PROVIDENCE-JOBS:START -->
-**0 current openings**
+**1 current opening**
 
 | Position | Location | Posted | Requisition |
 | --- | --- | --- | --- |
-| No matching openings are currently listed. |  |  |  |
+| [RN Resident - Cardiology](https://providence.jobs/portland-or/rn-resident-cardiology/BBA8E39872C846DE81B2B3FED4E21EBC/job/) | Portland, OR | 2026-11-18 | 472934 |
 
 [View the full Providence campaign](https://providence.jobs/campaigns/rn-resident-graduate/jobs/)
 <!-- PROVIDENCE-JOBS:END -->
